@@ -1,0 +1,9 @@
+{
+  "name": "isrc-song-finder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Search song metadata and copy ISRC codes for music discovery.",
+  "scripts": {
+    "dev": "netlify dev"
+  }
+}

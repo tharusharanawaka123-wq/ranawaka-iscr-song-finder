@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search songs and artists, find track ISRC codes, and copy an ISRC for Instagram Music search. Free music metadata finder.">
+  <meta name="keywords" content="ISRC finder, ISRC code search, find song ISRC, song code, Instagram music search, music identifier">
+  <meta name="theme-color" content="#08091b">
+  <meta property="og:title" content="ISRC Song Finder | Find & Copy Song ISRC Codes">
+  <meta property="og:description" content="Find a song, copy its ISRC code, and try it in Instagram Music search.">
+  <meta property="og:type" content="website">
+  <title>ISRC Song Finder – Find & Copy Song ISRC Codes</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="stars" aria-hidden="true"></div>
+  <header class="header wrap">
+    <a class="brand" href="/" aria-label="ISRC Song Finder home">
+      <span class="brand-mark">♫</span><span>ISRC <b>SONG FINDER</b></span>
+    </a>
+    <a class="header-link" href="#how-it-works">How it works <span>↗</span></a>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="pill"><span class="pulse"></span> MUSIC SEARCH MADE SIMPLE</div>
+      <h1>Find the song.<br><span class="gradient-text">Copy the ISRC.</span></h1>
+      <p class="hero-copy">Search millions of tracks by song title or artist. Find the track's ISRC code and copy it in one tap.</p>
+      <div class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </section>
+
+    <section class="search-panel" aria-label="Song search">
+      <form id="search-form">
+        <span class="search-symbol" aria-hidden="true">⌕</span>
+        <input id="query" type="search" placeholder="Search song or artist..." autocomplete="off" maxlength="100" required>
+        <button id="search-button" type="submit"><span>Search songs</span><b>→</b></button>
+      </form>
+      <div class="search-note"><span>✦</span> Search by track name, artist, or both</div>
+    </section>
+
+    <section class="results-section" aria-live="polite">
+      <div class="results-heading"><div><span class="eyebrow">DISCOVER</span><h2>Your search results</h2></div><span id="result-count" class="result-count"></span></div>
+      <div id="status" class="status-card"><div class="status-icon">♫</div><div><b>Your next favourite track is one search away.</b><p>Enter a song or artist above to get started.</p></div></div>
+      <div id="results" class="results-grid"></div>
+    </section>
+
+    <section id="how-it-works" class="steps-section">
+      <div class="section-intro"><span class="eyebrow">QUICK GUIDE</span><h2>Four simple steps</h2><p>Follow these steps to try finding your song in Instagram Music.</p></div>
+      <div class="steps-grid">
+        <article class="step-card"><div class="step-number">01</div><div class="step-icon">⌕</div><h3>Search a song</h3><p>Enter the song title or artist name in the search box.</p></article>
+        <article class="step-card"><div class="step-number">02</div><div class="step-icon">♫</div><h3>Choose the right track</h3><p>Check the title, artist and cover art, then find the correct version.</p></article>
+        <article class="step-card"><div class="step-number">03</div><div class="step-icon">▣</div><h3>Copy the ISRC</h3><p>Tap <b>Copy ISRC</b>. We copy it as <code>ISRC:XXXXXXXXXXXX</code>.</p></article>
+        <article class="step-card step-highlight"><div class="step-number">04</div><div class="step-icon instagram-icon">◎</div><h3>Search on Instagram</h3><p>Open Instagram → Add music → paste the copied ISRC into the music search box. Check whether the track appears.</p></article>
+      </div>
+      <p class="fine-print">Instagram's music catalogue varies by country and licensing. Searching with an ISRC may not return every track or guarantee that it is available in Instagram.</p>
+    </section>
+
+    <section class="info-strip">
+      <div class="info-symbol">ⓘ</div><div><b>What is an ISRC?</b><p>An International Standard Recording Code is a unique identifier assigned to a specific sound recording or music video. Different versions of a song can have different ISRCs.</p></div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <a class="brand footer-brand" href="/"><span class="brand-mark">♫</span><span>ISRC <b>SONG FINDER</b></span></a>
+    <p>Made for music discovery · An independent project by Ranawaka Electronic.</p>
+    <small>Not affiliated with Instagram, Spotify or Meta. Track metadata is provided by Spotify. ISRC search results on Instagram are not guaranteed.</small>
+  </footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/script.js"></script>
+</body>
+</html>
