@@ -5,22 +5,14 @@ Project contents
 - index.html: page structure and SEO metadata
 - style.css: responsive neon cinematic design and animations
 - script.js: search UI and one-tap ISRC copy
-- netlify/functions/search.js: secure Spotify API search function
+- netlify/functions/search.js: Deezer song search function
 - netlify.toml: Netlify build/function configuration
 - package.json: project metadata
 - robots.txt: crawler access
 - assets/: logo, favicon and placeholder artwork
 
-IMPORTANT: SET UP SPOTIFY API
-1. Create a Spotify Developer app in the Spotify Developer Dashboard.
-2. Copy its Client ID and Client Secret.
-3. In Netlify: Site configuration -> Environment variables.
-4. Add:
-   SPOTIFY_CLIENT_ID = your Client ID
-   SPOTIFY_CLIENT_SECRET = your Client Secret
-5. Redeploy the site after adding the variables.
-
-Never put the Client Secret in index.html or script.js. Never commit secrets to GitHub.
+MUSIC DATA
+Song search uses the public Deezer API. It needs no API key or environment variables.
 
 LOCAL TESTING
 - Install Node.js.
@@ -34,8 +26,8 @@ USAGE
 4. Open Instagram -> Add music -> paste into the music search field and see whether the track appears.
 
 LIMITATIONS
-- Spotify API access is subject to Spotify's current developer terms, quotas and app eligibility.
-- Not every Spotify track necessarily has an ISRC in the returned metadata.
+- Deezer API access is subject to Deezer's developer terms (non-commercial use) and request limits: https://developers.deezer.com/termsofuse
+- Not every track necessarily has an ISRC in the returned metadata.
 - Instagram's catalogue and search behaviour vary by country, rights and licensing. An ISRC search is not guaranteed to find a track on Instagram.
-- This project is not affiliated with Spotify, Instagram or Meta.
+- This project is not affiliated with Deezer, Instagram or Meta.
 - The site itself can be hosted on Netlify's free tier within its current usage limits; third-party API policies and limits still apply.
